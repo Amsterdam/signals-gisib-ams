@@ -32,7 +32,7 @@ azure-identity==1.25.3
     # via
     #   -r requirements_test.txt
     #   azure-monitor-opentelemetry-exporter
-azure-monitor-opentelemetry-exporter==1.0.0b57
+azure-monitor-opentelemetry-exporter==1.0.0b60
     # via -r requirements_test.txt
 billiard==4.3.0
     # via
@@ -258,7 +258,7 @@ oauthlib==4.0.1
     # via
     #   -r requirements_test.txt
     #   requests-oauthlib
-opentelemetry-api==1.44.0
+opentelemetry-api==1.45.3
     # via
     #   -r requirements_test.txt
     #   azure-monitor-opentelemetry-exporter
@@ -270,7 +270,7 @@ opentelemetry-api==1.44.0
     #   opentelemetry-instrumentation-wsgi
     #   opentelemetry-sdk
     #   opentelemetry-semantic-conventions
-opentelemetry-instrumentation==0.65b0
+opentelemetry-instrumentation==0.66b3
     # via
     #   -r requirements_test.txt
     #   opentelemetry-instrumentation-asgi
@@ -278,25 +278,25 @@ opentelemetry-instrumentation==0.65b0
     #   opentelemetry-instrumentation-django
     #   opentelemetry-instrumentation-psycopg2
     #   opentelemetry-instrumentation-wsgi
-opentelemetry-instrumentation-asgi==0.65b0
+opentelemetry-instrumentation-asgi==0.66b3
     # via -r requirements_test.txt
-opentelemetry-instrumentation-dbapi==0.65b0
+opentelemetry-instrumentation-dbapi==0.66b3
     # via
     #   -r requirements_test.txt
     #   opentelemetry-instrumentation-psycopg2
-opentelemetry-instrumentation-django==0.65b0
+opentelemetry-instrumentation-django==0.66b3
     # via -r requirements_test.txt
-opentelemetry-instrumentation-psycopg2==0.65b0
+opentelemetry-instrumentation-psycopg2==0.66b3
     # via -r requirements_test.txt
-opentelemetry-instrumentation-wsgi==0.65b0
+opentelemetry-instrumentation-wsgi==0.66b3
     # via
     #   -r requirements_test.txt
     #   opentelemetry-instrumentation-django
-opentelemetry-sdk==1.44.0
+opentelemetry-sdk==1.45.3
     # via
     #   -r requirements_test.txt
     #   azure-monitor-opentelemetry-exporter
-opentelemetry-semantic-conventions==0.65b0
+opentelemetry-semantic-conventions==0.66b3
     # via
     #   -r requirements_test.txt
     #   opentelemetry-instrumentation
@@ -305,7 +305,7 @@ opentelemetry-semantic-conventions==0.65b0
     #   opentelemetry-instrumentation-django
     #   opentelemetry-instrumentation-wsgi
     #   opentelemetry-sdk
-opentelemetry-util-http==0.65b0
+opentelemetry-util-http==0.66b3
     # via
     #   -r requirements_test.txt
     #   opentelemetry-instrumentation-asgi
