@@ -69,7 +69,7 @@ cryptography==50.0.1
     #   pyjwt
 deprecation==2.1.0
     # via python-keycloak
-django==5.2.17
+django==5.2.20
     # via
     #   -r requirements.in
     #   django-celery-beat
