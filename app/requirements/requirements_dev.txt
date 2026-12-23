@@ -436,7 +436,7 @@ six==1.17.0
     # via
     #   -r requirements_test.txt
     #   python-dateutil
-sqlparse==0.6.0
+sqlparse==0.6.1
     # via
     #   -r requirements_test.txt
     #   django

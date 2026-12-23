@@ -237,7 +237,7 @@ requests-toolbelt==1.0.0
     # via python-keycloak
 six==1.17.0
     # via python-dateutil
-sqlparse==0.6.0
+sqlparse==0.6.1
     # via django
 tornado==6.6.1
     # via flower
